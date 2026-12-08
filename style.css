@@ -1,7 +1,6 @@
-
-/* =========================
-   General Styles
-========================= */
+/* =========================================
+   GENERAL STYLES
+========================================= */
 
 * {
     margin: 0;
@@ -12,7 +11,376 @@
 body {
     font-family: 'Roboto', sans-serif;
     background-color: #ffffff;
-    padding: 20px;
+}
+
+
+/* =========================================
+   NAVBAR SECTION
+========================================= */
+
+.nav {
+    width: 100%;
+    height: 90px;
+
+    background-color: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+
+    /* Keep navbar visible while scrolling */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+/* Main Container */
+
+.nav-container {
+    width: 100%;
+    max-width: 1650px;
+    height: 100%;
+
+    margin: 0 auto;
+    padding: 0 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    color: #111111;
+    text-decoration: none;
+}
+
+.nav-logo-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #111111;
+    color: #ffffff;
+
+    border-radius: 13px;
+
+    font-size: 22px;
+    font-weight: 700;
+
+    transition: transform 0.4s ease;
+}
+
+/* Rotate T in the opposite direction */
+
+.nav-logo:hover .nav-logo-icon {
+    transform: rotate(-45deg);
+}
+
+.nav-logo-text {
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+
+/* =========================================
+   DESKTOP NAVIGATION
+========================================= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    list-style: none;
+}
+
+.nav-link {
+    display: block;
+
+    padding: 14px 21px;
+
+    color: #777777;
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: 500;
+
+    border-radius: 30px;
+
+    transition: all 0.3s ease;
+}
+
+/* Home Active Style */
+
+.nav-link-home {
+    background-color: #f3f3f4;
+    color: #111111;
+}
+
+/* Other Links Hover */
+
+.nav-link:not(.nav-link-home):hover {
+    background-color: #f3f3f4;
+    color: #111111;
+}
+
+
+/* =========================================
+   NAVIGATION ACTIONS
+========================================= */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-action-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #111111;
+    text-decoration: none;
+
+    transition: transform 0.3s ease;
+}
+
+.nav-action-icon .material-icons {
+    font-size: 25px;
+}
+
+.nav-action-icon:hover {
+    transform: scale(1.12);
+}
+
+
+/* =========================================
+   MOBILE MENU CHECKBOX
+========================================= */
+
+.nav-menu-checkbox {
+    display: none;
+}
+
+
+/* =========================================
+   HAMBURGER MENU BUTTON
+========================================= */
+
+.nav-menu-button {
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    color: #111111;
+}
+
+.nav-menu-button .material-icons {
+    font-size: 27px;
+}
+
+.nav-menu-close {
+    display: none;
+}
+
+
+/* =========================================
+   MOBILE DROPDOWN MENU
+========================================= */
+
+.nav-mobile-menu {
+    display: none;
+
+    position: absolute;
+
+    top: calc(100% + 8px);
+    left: 16px;
+    right: 16px;
+
+    flex-direction: column;
+    gap: 7px;
+
+    list-style: none;
+
+    padding: 12px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+    border-radius: 16px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.10);
+
+    z-index: 1001;
+}
+
+
+/* Mobile Menu Links */
+
+.nav-mobile-link {
+    display: block;
+
+    padding: 13px 17px;
+
+    color: #777777;
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+}
+
+/* Mobile Home Active Style */
+
+.nav-mobile-home {
+    background-color: #f3f3f4;
+    color: #111111;
+}
+
+/* Mobile Links Hover */
+
+.nav-mobile-link:not(.nav-mobile-home):hover {
+    background-color: #f3f3f4;
+    color: #111111;
+}
+
+
+/* =========================================
+   OPEN AND CLOSE MOBILE MENU
+========================================= */
+
+/* Show dropdown when checkbox is checked */
+
+#nav-menu-toggle:checked ~ .nav-mobile-menu {
+    display: flex;
+}
+
+/* Hide Hamburger Icon */
+
+#nav-menu-toggle:checked ~ .nav-actions .nav-menu-open {
+    display: none;
+}
+
+/* Show Close Icon */
+
+#nav-menu-toggle:checked ~ .nav-actions .nav-menu-close {
+    display: block;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    .nav-container {
+        padding: 0 25px;
+    }
+
+    .nav-links {
+        gap: 3px;
+    }
+
+    .nav-link {
+        padding: 12px 14px;
+        font-size: 15px;
+    }
+
+    .nav-actions {
+        gap: 20px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .nav {
+        height: 75px;
+    }
+
+    .nav-container {
+        padding: 0 20px;
+    }
+
+    /* Hide Desktop Navigation */
+
+    .nav-links {
+        display: none;
+    }
+
+    /* Show Hamburger Button */
+
+    .nav-menu-button {
+        display: flex;
+    }
+
+    .nav-actions {
+        gap: 20px;
+    }
+
+    .nav-logo-icon {
+        width: 39px;
+        height: 39px;
+    }
+
+    .nav-logo-text {
+        font-size: 22px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE SCREENS
+========================================= */
+
+@media screen and (max-width: 400px) {
+
+    .nav-container {
+        padding: 0 14px;
+    }
+
+    .nav-logo {
+        gap: 8px;
+    }
+
+    .nav-logo-text {
+        font-size: 19px;
+    }
+
+    .nav-actions {
+        gap: 14px;
+    }
+
+    .nav-action-icon .material-icons {
+        font-size: 23px;
+    }
+
 }
 
 /* =========================
