@@ -85,7 +85,7 @@ body {
 /* Rotate T in the opposite direction */
 
 .nav-logo:hover .nav-logo-icon {
-    transform: rotate(-45deg);
+    transform: rotate(-20deg);
 }
 
 .nav-logo-text {
@@ -872,6 +872,352 @@ body {
 
     .stat-item p {
         font-size: 11px;
+    }
+
+}
+
+/* ==================================================
+   BEST SECTION
+================================================== */
+
+.best {
+    width: 100%;
+    padding: 80px 20px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   MAIN CONTAINER
+================================================== */
+
+.best-container {
+    max-width: 1500px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+}
+
+
+/* ==================================================
+   BEST CARDS
+================================================== */
+
+.best-card {
+    flex: 1;
+    min-width: 0;
+    min-height: 387px;
+
+    padding: 30px 35px 30px 45px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+
+    border-radius: 25px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+/* Watch Card */
+.best-watch-card {
+    background-color: #f4f3f4;
+    color: #111111;
+}
+
+
+/* Audio Card */
+.best-audio-card {
+    background-color: #101010;
+    color: #ffffff;
+}
+
+
+/* ==================================================
+   CARD CONTENT
+================================================== */
+
+.best-card-content {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+
+/* Card Label */
+.best-card-label {
+    color: #ff4938;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 16px;
+}
+
+
+/* Card Title */
+.best-card-title {
+    font-size: 35px;
+    font-weight: 600;
+    line-height: 1.5;
+
+    margin: 0 0 12px;
+}
+
+
+/* Card Description */
+.best-card-description {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.6;
+
+    color: #666666;
+
+    margin: 0 0 20px;
+    max-width: 280px;
+}
+
+
+/* Audio Description */
+.best-audio-card .best-card-description {
+    color: #c5c5c5;
+}
+
+
+/* ==================================================
+   CARD BUTTONS
+================================================== */
+
+.best-card-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 59px;
+    padding: 0 29px;
+
+    border-radius: 50px;
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* Watch Button */
+.best-watch-button {
+    background-color: #101010;
+    color: #ffffff;
+}
+
+
+/* Audio Button */
+.best-audio-button {
+    background-color: #ffffff;
+    color: #101010;
+}
+
+
+/* Buttons Hover */
+.best-card-button:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ==================================================
+   CARD IMAGES
+================================================== */
+
+.best-card-image {
+    flex: 0 0 46%;
+    width: 46%;
+    height: 300px;
+    max-width: 330px;
+
+    border-radius: 30px;
+    overflow: hidden;
+
+    /* Image frame is straight by default */
+    transform: rotate(0deg);
+
+    /* Rotate the entire frame on hover */
+    transition: transform 0.4s ease;
+}
+
+
+/* Image Styling */
+.best-card-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    object-fit: cover;
+
+    /* Keep the image itself straight */
+    transform: none;
+    transition: none;
+}
+
+
+/* Image Frame Hover */
+.best-card-image:hover {
+    transform: rotate(-3deg);
+}
+
+
+/* ==================================================
+   TABLET RESPONSIVE
+================================================== */
+
+@media (max-width: 1100px) {
+
+    .best {
+        padding: 60px 20px;
+    }
+
+    .best-container {
+        gap: 20px;
+    }
+
+    .best-card {
+        min-height: 320px;
+
+        padding: 25px;
+        gap: 15px;
+
+        border-radius: 22px;
+    }
+
+    .best-card-title {
+        font-size: 26px;
+        line-height: 1.4;
+        font-weight: 600;
+    }
+
+    .best-card-description {
+        font-size: 15px;
+        margin-bottom: 17px;
+    }
+
+    .best-card-label {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    .best-card-image {
+        flex-basis: 44%;
+        width: 44%;
+        height: 240px;
+    }
+
+    .best-card-button {
+        min-height: 50px;
+        padding: 0 22px;
+        font-size: 14px;
+    }
+
+}
+
+
+/* ==================================================
+   MOBILE RESPONSIVE
+================================================== */
+
+@media (max-width: 700px) {
+
+    .best {
+        padding: 40px 16px;
+    }
+
+    .best-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    /* Stack Image Above Content */
+    .best-card {
+        flex-direction: column-reverse;
+        align-items: stretch;
+
+        padding: 18px;
+        gap: 22px;
+
+        min-height: auto;
+        border-radius: 20px;
+    }
+
+    /* Image */
+    .best-card-image {
+        width: 100%;
+        max-width: none;
+        height: 250px;
+
+        flex: none;
+        border-radius: 18px;
+    }
+
+    /* Content */
+    .best-card-content {
+        width: 100%;
+    }
+
+    .best-card-label {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .best-card-title {
+        font-size: 28px;
+        line-height: 1.35;
+        margin-bottom: 10px;
+    }
+
+    .best-card-description {
+        font-size: 15px;
+        max-width: 100%;
+        margin-bottom: 18px;
+    }
+
+    .best-card-button {
+        min-height: 50px;
+        padding: 0 25px;
+        font-size: 15px;
+    }
+
+}
+
+
+/* ==================================================
+   SMALL MOBILE SCREENS
+================================================== */
+
+@media (max-width: 400px) {
+
+    .best-card {
+        padding: 15px;
+    }
+
+    .best-card-image {
+        height: 210px;
+    }
+
+    .best-card-title {
+        font-size: 24px;
     }
 
 }
