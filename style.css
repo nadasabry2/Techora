@@ -1824,3 +1824,245 @@ body {
 }
 
 /* ================= END FEATURED COLLECTION ================= */
+
+
+/* ================= SEASON SALE SECTION ================= */
+
+.season-sale {
+    /* Main Section */
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    max-width: 1500px;
+    min-height: 508px;
+
+    margin: 88px auto;
+    padding: 70px 75px;
+
+    border-radius: 40px;
+    overflow: hidden;
+
+    background-color: #333333;
+}
+
+/* Background Image */
+
+.season-sale__background {
+    position: absolute;
+    inset: 0;
+
+    background-image: url("images/WhatsApp\ Image\ 2026-12-10\ at\ 9.53.11\ PM.jpeg");
+    /* Replace the image URL with your own image */
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    transform: scale(1);
+    transition: transform 0.7s ease;
+
+    z-index: 0;
+}
+
+/* Image Zoom Hover */
+
+.season-sale:hover .season-sale__background {
+    transform: scale(1.05);
+}
+
+/* Dark Overlay */
+
+.season-sale__overlay {
+    position: absolute;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.65);
+
+    z-index: 1;
+}
+
+/* Content Container */
+
+.season-sale__content {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: 100%;
+    max-width: 570px;
+}
+
+/* Subtitle */
+
+.season-sale__subtitle {
+    color: #ffad9c;
+
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    margin-bottom: 20px;
+}
+
+/* Main Heading */
+
+.season-sale__title {
+    color: #ffffff;
+
+    font-size: 60px;
+    font-weight: 750;
+    line-height: 1.1;
+
+    margin: 0 0 20px;
+}
+
+/* Description */
+
+.season-sale__description {
+    color: #d5d5d5;
+
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.55;
+
+    margin: 0 0 32px;
+
+    max-width: 570px;
+}
+
+/* Button */
+
+.season-sale__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 69px;
+    padding: 0 38px;
+
+    background-color: #ff5538;
+    color: #ffffff;
+
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+
+    border-radius: 50px;
+
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+
+.season-sale__button:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 22px rgba(400, 81, 50, 0.4);
+
+    background-color: #ff5538;
+}
+
+/* ================= TABLET RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+
+    .season-sale {
+        max-width: calc(100% - 60px);
+        min-height: 460px;
+
+        padding: 55px 50px;
+
+        border-radius: 32px;
+    }
+
+    .season-sale__title {
+        font-size: 48px;
+    }
+
+    .season-sale__description {
+        font-size: 18px;
+        max-width: 500px;
+    }
+
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 600px) {
+
+    .season-sale {
+        max-width: calc(100% - 32px);
+        min-height: 440px;
+
+        padding: 40px 25px;
+
+        margin: 45px auto;
+
+        border-radius: 25px;
+    }
+
+    .season-sale__background {
+        background-position: center;
+    }
+
+    .season-sale__overlay {
+        background-color: rgba(0, 0, 0, 0.7);
+    }
+
+    .season-sale__content {
+        max-width: 100%;
+    }
+
+    .season-sale__subtitle {
+        font-size: 13px;
+        margin-bottom: 16px;
+    }
+
+    .season-sale__title {
+        font-size: clamp(34px, 8vw, 42px);
+        line-height: 1.15;
+
+        margin-bottom: 18px;
+    }
+
+    .season-sale__description {
+        font-size: 15px;
+        line-height: 1.6;
+
+        margin-bottom: 25px;
+    }
+
+    .season-sale__button {
+        min-height: 56px;
+        padding: 0 30px;
+
+        font-size: 16px;
+    }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 380px) {
+
+    .season-sale {
+        padding: 35px 20px;
+        min-height: 420px;
+    }
+
+    .season-sale__title {
+        font-size: 32px;
+    }
+
+    .season-sale__description {
+        font-size: 14px;
+    }
+
+}
+
+/* ================= END SEASON SALE SECTION ================= */
