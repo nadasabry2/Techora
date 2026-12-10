@@ -1375,18 +1375,20 @@ body {
     }
 
     .categories-container {
-        justify-content: flex-start;
-        flex-direction: row;
+        display: grid;
+        grid-template-columns: repeat(2,minmax(0,1fr));
         gap: 30px 10px;
     }
 
     .categories-item {
-        flex: 0 0 calc((100% - 10px) / 2);
+        width: 100%;
+        min-width: 0;
         max-width: none;
     }
 
     .categories-image-wrapper {
-        width: 160px;
+        width: 100%;
+        aspect-ratio: 1/1;
         height: 160px;
     }
 
@@ -2222,3 +2224,193 @@ body {
 
 }
 /* ================= END FEATURES SECTION ================= */
+
+
+/* ================= STEPS SECTION ================= */
+
+.steps {
+    width: 100%;
+    padding: 27px 20px 55px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.steps-container {
+    max-width: 1498px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Section Heading */
+
+.steps-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.steps-heading {
+    font-size: 48px;
+    font-weight: 700;
+    color: #111111;
+    margin: 0 0 8px;
+}
+
+.steps-subtitle {
+    font-size: 20px;
+    font-weight: 400;
+    color: #737373;
+    margin: 0;
+}
+
+/* Steps Cards Layout */
+
+.steps-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+}
+
+/* Individual Card */
+
+.steps-card {
+    flex: 1 1 calc((100% - 60px) / 3);
+    min-width: 0;
+    min-height: 280px;
+    padding: 36px 37px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    background-color: #f4f4f5;
+    border-radius: 26px;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Step Number */
+
+.steps-number {
+    font-size: 56px;
+    font-weight: 700;
+    color: #d4d4d8;
+    line-height: 1.2;
+    margin-bottom: 24px;
+
+    transition: color 0.3s ease;
+}
+
+/* Card Title */
+
+.steps-card-title {
+    font-size: 23px;
+    font-weight: 700;
+    color: #171717;
+    margin: 0 0 12px;
+}
+
+/* Card Description */
+
+.steps-card-description {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #737373;
+    margin: 0;
+}
+
+/* Card Hover Effect */
+
+.steps-card:hover {
+    background-color: #ffffff;
+}
+
+.steps-card:hover .steps-number {
+    color: #f97316;
+}
+
+/* ================= TABLET RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+
+    .steps {
+        padding: 35px 25px 45px;
+    }
+
+    .steps-heading {
+        font-size: 40px;
+    }
+
+    .steps-header {
+        margin-bottom: 38px;
+    }
+
+    .steps-card {
+        flex: 0 0 calc((100% - 30px) / 2);
+        min-height: 260px;
+        padding: 30px;
+    }
+
+    .steps-number {
+        font-size: 50px;
+        margin-bottom: 20px;
+    }
+
+    .steps-card-title {
+        font-size: 21px;
+    }
+
+    .steps-card-description {
+        font-size: 17px;
+    }
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 600px) {
+
+    .steps {
+        padding: 30px 18px 40px;
+    }
+
+    .steps-heading {
+        font-size: 32px;
+    }
+
+    .steps-subtitle {
+        font-size: 16px;
+    }
+
+    .steps-header {
+        margin-bottom: 30px;
+    }
+
+    .steps-cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .steps-card {
+        flex: 0 0 100%;
+        width: 100%;
+        min-height: 230px;
+        padding: 28px;
+    }
+
+    .steps-number {
+        font-size: 46px;
+        margin-bottom: 18px;
+    }
+
+    .steps-card-title {
+        font-size: 20px;
+    }
+
+    .steps-card-description {
+        font-size: 16px;
+    }
+}
+
+/* ================= END STEPS SECTION ================= */
