@@ -2629,3 +2629,278 @@ body {
 
 }
 /* ================= END FORM SECTION ================= */
+
+/* ==================== Footer Section ==================== */
+
+.footer {
+    width: 100%;
+    background-color: #f5f5f5;
+    padding: 88px 0 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Main Footer Container */
+.footer__container {
+    width: 79%;
+    max-width: 1500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 74px;
+}
+
+/* ==================== Brand Section ==================== */
+
+.footer__brand {
+    width: 27%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer__brand-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 18px;
+}
+
+/* Brand Logo */
+.footer__logo {
+    width: 42px;
+    height: 42px;
+    background-color: #111;
+    color: #fff;
+    border-radius: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+/* Logo Hover Effect */
+.footer__logo:hover {
+    transform: rotate(-12deg);
+}
+
+.footer__brand-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111;
+    margin: 0;
+}
+
+.footer__description {
+    max-width: 390px;
+    font-size: 17px;
+    line-height: 1.55;
+    color: #6b6b6b;
+    margin: 0;
+}
+
+/* ==================== Footer Columns ==================== */
+
+.footer__column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 15%;
+}
+
+.footer__heading {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+    margin: 4px 0 22px;
+}
+
+/* Footer Links */
+.footer__links {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer__links a {
+    display: inline-block;
+    text-decoration: none;
+    color: #737373;
+    font-size: 17px;
+    transition: all 0.3s ease;
+}
+
+/* Links Hover Effect */
+.footer__links a:hover {
+    color: #000;
+    transform: translateX(7px);
+}
+
+/* ==================== Footer Bottom ==================== */
+
+.footer__bottom {
+    width: 79%;
+    max-width: 1500px;
+    margin: 0 auto;
+    min-height: 88px;
+    border-top: 1px solid #e5e5e5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer__copyright,
+.footer__credit {
+    color: #737373;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* ==================== Tablet Responsive ==================== */
+
+@media screen and (max-width: 991px) {
+
+    .footer {
+        padding-top: 65px;
+    }
+
+    .footer__container {
+        width: 85%;
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: 55px;
+        padding-bottom: 55px;
+    }
+
+    /* First Row: Brand + Shop */
+    .footer__brand,
+    .footer__shop {
+        width: 50%;
+    }
+
+    /* Second Row: Pages + Support */
+    .footer__pages,
+    .footer__support {
+        width: 50%;
+    }
+
+    .footer__description {
+        max-width: 340px;
+    }
+
+    .footer__bottom {
+        width: 85%;
+    }
+
+}
+
+/* ==================== Mobile Responsive ==================== */
+
+@media screen and (max-width: 576px) {
+
+    .footer {
+        padding-top: 45px;
+    }
+
+    .footer__container {
+        width: 88%;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        padding-bottom: 40px;
+    }
+
+    /* Brand Takes Full Row */
+    .footer__brand {
+        width: 100%;
+    }
+
+    .footer__brand-header {
+        margin-bottom: 15px;
+    }
+
+    .footer__logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .footer__brand-name {
+        font-size: 23px;
+    }
+
+    .footer__description {
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    /* Navigation Layout:
+       Left Side: Shop + Support
+       Right Side: Pages
+    */
+    .footer__shop,
+    .footer__pages,
+    .footer__support {
+        width: auto;
+    }
+
+    .footer__container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+
+    .footer__brand {
+        flex-basis: 100%;
+    }
+
+    .footer__shop {
+        flex-basis: calc(50% - 15px);
+    }
+
+    .footer__pages {
+        flex-basis: calc(50% - 15px);
+    }
+
+    .footer__support {
+        flex-basis: calc(50% - 15px);
+        margin-top: -5px;
+    }
+
+    .footer__heading {
+        font-size: 17px;
+        margin-bottom: 20px;
+    }
+
+    .footer__links {
+        gap: 15px;
+    }
+
+    .footer__links a {
+        font-size: 15px;
+    }
+
+    /* Footer Bottom */
+    .footer__bottom {
+        width: 88%;
+        padding: 22px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .footer__copyright,
+    .footer__credit {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+}
+
