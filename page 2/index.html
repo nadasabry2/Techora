@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Techora | Shop</title>
+
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="shop">
+
+  <!-- Shop Banner -->
+  <div class="shop-hero">
+    <h1 class="shop-hero-title">Shop</h1>
+  </div>
+
+  <div class="shop-content">
+
+    <!-- Heading and Search -->
+    <div class="shop-topbar">
+      <h2 class="shop-tagline">Give all you need</h2>
+
+      <label class="shop-search-wrap">
+        <input class="shop-search" type="search"
+          placeholder="Search products..." aria-label="Search products">
+      </label>
+    </div>
+
+    <div class="shop-main">
+
+      <!-- Category Sidebar -->
+      <aside class="shop-sidebar">
+
+        <h3 class="shop-sidebar-heading">Category</h3>
+
+        <nav class="shop-category-list">
+          <button class="shop-category-button is-active" data-filter="All" type="button">
+            <span>All products</span><span class="shop-category-count" data-count-for="All">23</span>
+          </button>
+          <button class="shop-category-button" data-filter="Watches" type="button">
+            <span>Watches</span><span class="shop-category-count" data-count-for="Watches">6</span>
+          </button>
+          <button class="shop-category-button" data-filter="Audio" type="button">
+            <span>Audio</span><span class="shop-category-count" data-count-for="Audio">4</span>
+          </button>
+          <button class="shop-category-button" data-filter="Phones" type="button">
+            <span>Phones</span><span class="shop-category-count" data-count-for="Phones">4</span>
+          </button>
+          <button class="shop-category-button" data-filter="Cameras" type="button">
+            <span>Cameras</span><span class="shop-category-count" data-count-for="Cameras">4</span>
+          </button>
+          <button class="shop-category-button" data-filter="Accessories" type="button">
+            <span>Accessories</span><span class="shop-category-count" data-count-for="Accessories">5</span>
+          </button>
+        </nav>
+
+        <!-- Price Filter -->
+        <div class="shop-price-panel">
+          <div class="shop-price-head">
+            <h3 class="shop-price-label">Max price</h3>
+            <output class="shop-price-value" for="shop-price-range">$500</output>
+          </div>
+
+          <input class="shop-price-range" id="shop-price-range"
+            type="range" min="5" max="500" value="500" step="1">
+
+          <div class="shop-price-limits">
+            <span>$5</span><span>$500</span>
+          </div>
+        </div>
+
+      </aside>
+
+      <!-- Products -->
+      <main class="shop-products-area">
+
+        <div class="shop-products-toolbar">
+          <p class="shop-results-count">Showing 23 products</p>
+
+          <select class="shop-sort-select" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="low-high">Low to High</option>
+            <option value="high-low">High to Low</option>
+            <option value="a-z">A to Z</option>
+          </select>
+        </div>
+
+        <div class="shop-product-grid">
+
+          <!-- WATCHES -->
+          <article class="shop-product-card" data-name="Pulse Ultra Smartwatch" data-category="Watches" data-price="199" data-rate="4.9" data-review="1.4k" data-featured="23">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=720&q=85" alt="Pulse Ultra Smartwatch" loading="lazy">
+              <span class="shop-product-badge">New</span>
+              <span class="shop-product-category-tag">Watches</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line">
+                <h3 class="shop-product-name">Pulse Ultra Smartwatch</h3>
+                <strong class="shop-product-price">$199</strong>
+              </div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.9</b></span><span>(1.4k reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Pulse Active Band" data-category="Watches" data-price="149" data-rate="4.7" data-review="980" data-featured="22">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=720&q=85" alt="Pulse Active Band" loading="lazy">
+              <span class="shop-product-category-tag">Watches</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Pulse Active Band</h3><strong class="shop-product-price">$149</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.7</b></span><span>(980 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Pulse Sport Edition" data-category="Watches" data-price="129" data-rate="4.6" data-review="640" data-featured="21">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=720&q=85" alt="Pulse Sport Edition" loading="lazy">
+              <span class="shop-product-category-tag">Watches</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Pulse Sport Edition</h3><strong class="shop-product-price">$129</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.6</b></span><span>(640 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Aura Minimal Watch" data-category="Watches" data-price="119" data-rate="4.5" data-review="420" data-featured="20">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?auto=format&fit=crop&w=720&q=85" alt="Aura Minimal Watch" loading="lazy">
+              <span class="shop-product-category-tag">Watches</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Aura Minimal Watch</h3><strong class="shop-product-price">$119</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.5</b></span><span>(420 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Pulse Rugged Watch" data-category="Watches" data-price="169" data-rate="4.8" data-review="760" data-featured="19">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=720&q=85" alt="Pulse Rugged Watch" loading="lazy">
+              <span class="shop-product-badge">New</span>
+              <span class="shop-product-category-tag">Watches</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Pulse Rugged Watch</h3><strong class="shop-product-price">$169</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.8</b></span><span>(760 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Classic Steel Watch" data-category="Watches" data-price="239" data-rate="4.7" data-review="510" data-featured="18">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=720&q=85" alt="Classic Steel Watch" loading="lazy">
+              <span class="shop-product-category-tag">Watches</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Classic Steel Watch</h3><strong class="shop-product-price">$239</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.7</b></span><span>(510 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <!-- AUDIO -->
+          <article class="shop-product-card" data-name="Studio Pro Headphones" data-category="Audio" data-price="189" data-rate="4.8" data-review="1.1k" data-featured="17">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=720&q=85" alt="Studio Pro Headphones" loading="lazy">
+              <span class="shop-product-category-tag">Audio</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Studio Pro Headphones</h3><strong class="shop-product-price">$189</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.8</b></span><span>(1.1k reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="SoundWave Wireless" data-category="Audio" data-price="129" data-rate="4.7" data-review="870" data-featured="16">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=720&q=85" alt="SoundWave Wireless" loading="lazy">
+              <span class="shop-product-category-tag">Audio</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">SoundWave Wireless</h3><strong class="shop-product-price">$129</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.7</b></span><span>(870 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Echo Wireless Earbuds" data-category="Audio" data-price="79" data-rate="4.6" data-review="2.2k" data-featured="15">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=720&q=85" alt="Echo Wireless Earbuds" loading="lazy">
+              <span class="shop-product-category-tag">Audio</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Echo Wireless Earbuds</h3><strong class="shop-product-price">$79</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.6</b></span><span>(2.2k reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Bassline Bluetooth Speaker" data-category="Audio" data-price="99" data-rate="4.5" data-review="540" data-featured="14">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=720&q=85" alt="Bassline Bluetooth Speaker" loading="lazy">
+              <span class="shop-product-category-tag">Audio</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Bassline Bluetooth Speaker</h3><strong class="shop-product-price">$99</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.5</b></span><span>(540 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <!-- PHONES -->
+          <article class="shop-product-card" data-name="Phone X Pro" data-category="Phones" data-price="499" data-rate="4.9" data-review="2.4k" data-featured="13">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=720&q=85" alt="Phone X Pro" loading="lazy">
+              <span class="shop-product-category-tag">Phones</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Phone X Pro</h3><strong class="shop-product-price">$499</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.9</b></span><span>(2.4k reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Nova Smartphone" data-category="Phones" data-price="429" data-rate="4.8" data-review="980" data-featured="12">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=720&q=85" alt="Nova Smartphone" loading="lazy">
+              <span class="shop-product-category-tag">Phones</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Nova Smartphone</h3><strong class="shop-product-price">$429</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.8</b></span><span>(980 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Pixel One" data-category="Phones" data-price="379" data-rate="4.7" data-review="1.2k" data-featured="11">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=720&q=85" alt="Pixel One" loading="lazy">
+              <span class="shop-product-category-tag">Phones</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Pixel One</h3><strong class="shop-product-price">$379</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.7</b></span><span>(1.2k reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Phone Mini" data-category="Phones" data-price="299" data-rate="4.5" data-review="690" data-featured="10">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=720&q=85" alt="Phone Mini" loading="lazy">
+              <span class="shop-product-category-tag">Phones</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Phone Mini</h3><strong class="shop-product-price">$299</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.5</b></span><span>(690 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <!-- CAMERAS -->
+          <article class="shop-product-card" data-name="Creator Digital Camera" data-category="Cameras" data-price="459" data-rate="4.8" data-review="530" data-featured="9">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=720&q=85" alt="Creator Digital Camera" loading="lazy">
+              <span class="shop-product-badge">New</span>
+              <span class="shop-product-category-tag">Cameras</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Creator Digital Camera</h3><strong class="shop-product-price">$459</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.8</b></span><span>(530 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Snap Compact Camera" data-category="Cameras" data-price="229" data-rate="4.5" data-review="720" data-featured="8">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=720&q=85" alt="Snap Compact Camera" loading="lazy">
+              <span class="shop-product-category-tag">Cameras</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Snap Compact Camera</h3><strong class="shop-product-price">$229</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.5</b></span><span>(720 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Retro Film Camera" data-category="Cameras" data-price="159" data-rate="4.6" data-review="680" data-featured="7">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="WhatsApp Image 2026-12-17 at 8.05.23 PM.jpeg" alt="Retro Film Camera" loading="lazy">
+              <span class="shop-product-category-tag">Cameras</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Retro Film Camera</h3><strong class="shop-product-price">$159</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.6</b></span><span>(680 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Action Cam 4K" data-category="Cameras" data-price="279" data-rate="4.7" data-review="960" data-featured="6">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=720&q=85" alt="Action Cam 4K" loading="lazy">
+              <span class="shop-product-category-tag">Cameras</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Action Cam 4K</h3><strong class="shop-product-price">$279</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.7</b></span><span>(960 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <!-- ACCESSORIES -->
+          <article class="shop-product-card" data-name="Everyday Backpack" data-category="Accessories" data-price="89" data-rate="4.6" data-review="1.0k" data-featured="5">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=720&q=85" alt="Everyday Backpack" loading="lazy">
+              <span class="shop-product-badge">New</span>
+              <span class="shop-product-category-tag">Accessories</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Everyday Backpack</h3><strong class="shop-product-price">$89</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.6</b></span><span>(1.0k reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Wireless Charging Pad" data-category="Accessories" data-price="35" data-rate="4.5" data-review="1.6k" data-featured="4">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=720&q=85" alt="Wireless Charging Pad" loading="lazy">
+              <span class="shop-product-category-tag">Accessories</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Wireless Charging Pad</h3><strong class="shop-product-price">$35</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.5</b></span><span>(1.6k reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Cable Organizer Clips" data-category="Accessories" data-price="5" data-rate="4.3" data-review="2.1k" data-featured="3">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=720&q=85" alt="Cable Organizer Clips" loading="lazy">
+              <span class="shop-product-category-tag">Accessories</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Cable Organizer Clips</h3><strong class="shop-product-price">$5</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.3</b></span><span>(2.1k reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Laptop Sleeve" data-category="Accessories" data-price="49" data-rate="4.7" data-review="560" data-featured="2">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=720&q=85" alt="Laptop Sleeve" loading="lazy">
+              <span class="shop-product-category-tag">Accessories</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Laptop Sleeve</h3><strong class="shop-product-price">$49</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.7</b></span><span>(560 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <article class="shop-product-card" data-name="Premium Wallet" data-category="Accessories" data-price="59" data-rate="4.7" data-review="280" data-featured="1">
+            <div class="shop-product-image-wrap">
+              <img class="shop-product-image" src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=720&q=85" alt="Premium Wallet" loading="lazy">
+              <span class="shop-product-category-tag">Accessories</span>
+            </div>
+            <div class="shop-product-info">
+              <div class="shop-product-title-line"><h3 class="shop-product-name">Premium Wallet</h3><strong class="shop-product-price">$59</strong></div>
+              <div class="shop-product-meta"><span class="shop-product-rating">★ <b>4.7</b></span><span>(280 reviews)</span></div>
+              <div class="shop-product-actions"><button class="shop-add-cart" type="button">Add to Cart</button><button class="shop-view-button" type="button">View</button></div>
+            </div>
+          </article>
+
+          <div class="shop-empty-state">
+            No products match your search. Try another word or category.
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+</section>
+
+<script src="scribt.js" defer></script>
+</body>
+</html>
