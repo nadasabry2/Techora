@@ -738,3 +738,25 @@
     font-size: 8px;
   }
 }
+
+/* ================= MOBILE BUTTONS RESPONSIVE ================= */
+
+@media (max-width: 576px) {
+
+    .shop-product-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .shop-product-actions button,
+    .shop-product-actions a {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        white-space: nowrap;
+        justify-content: center;
+    }
+
+}
